@@ -1,0 +1,74 @@
+{
+    "Tutorial": [
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "If you are new to this software, please follow the tutorial provided.",
+        "id": 1,
+        "priority": "V1.1",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Welcome to Todo!"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "To create a task, simply click 'Add' at the bottom left corner. To name the task, click on the black bar next to 'Title'. Add a priority to the task (how important is the task?). Add a deadline for when the task should be finished and lastly add a description to the task. After that click the 'save' button and your first task should have been created!",
+        "id": 2,
+        "priority": "",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Create tasks"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "To complete a task, simply click the task, then click the 'Complete' button found at the bottom left of your screen.",
+        "id": 3,
+        "priority": "",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Complete tasks"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "To delete a task, simply click the task, then click the 'Remove' button found at the bottom left of your screen.",
+        "id": 4,
+        "priority": "",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Delete tasks"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "To create a collection, simply click the 'New' button at the top left of your screen, then give the collection a name and click 'ok'.",
+        "id": 5,
+        "priority": "",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Create collections"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "To remove a collection, simply click the 'Delete' button at the top left of your screen, then click 'ok' (must have at least one collection).",
+        "id": 6,
+        "priority": "",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "Delete collections"
+        },
+        {
+        "attachment": "",
+        "completed": false,
+        "deadline": "",
+        "description": "Todo is a task handler connected to the cloud that you can use to handle tasks and organize your life, work, projects and more.",
+        "id": 7,
+        "priority": "V1.1",
+        "time_created": "2026-05-16T22:00:00.000000",
+        "title": "About Todo"
+        }
+    ]
+}
